@@ -192,6 +192,48 @@
   "fss_id_021": {"glass": 0},
   "fss_id_022": {"wood": 0},
 
+  "fss_id_023": {
+    "Sankey_spec_filename": "Textile_Materials_EU27_2019_2035_Napolano.json",
+    "size_width": 1100,
+    "size_height": 400,
+    "scale": 3,
+    "Jupyter_notebook_origin": "1_F_Textile_Materials_EU27_2019_2035_Napolano.ipynb",
+    "Jupyter_origin_commit_id": "0e199f9",    
+    "floweaver_repo_URL": "https://github.com/ricklupton/floweaver",
+    "floweaver_commit_id_or_version_tag": "64bd857"
+  },
 
+  "fss_id_024": {
+    "Sankey_spec_filename": "Carbon_flows_Dutch_economy_Petrik_2020.json",
+    "size_width": 1100,
+    "size_height": 400,
+    "scale": 0.5,
+    "Jupyter_notebook_origin": "1_F_carbon_flows_Dutch_economy_Petrik_2020.ipynb",
+    "Jupyter_origin_commit_id": "0e199f9",    
+    "floweaver_repo_URL": "https://github.com/ricklupton/floweaver",
+    "floweaver_commit_id_or_version_tag": "64bd857"
+  },
+
+  "fss_id_025": {
+    "Sankey_spec_filename": "Plastic_packaging_flows_Europe_Cimpan_2014.json",
+    "size_width": 1100,
+    "size_height": 400,
+    "scale": 0.004,
+    "Jupyter_notebook_origin": "1_F_plastic_packaging_flows_Europe_Cimpan_2014.ipynb",
+    "Jupyter_origin_commit_id": "0e199f9",    
+    "floweaver_repo_URL": "https://github.com/ricklupton/floweaver",
+    "floweaver_commit_id_or_version_tag": "64bd857"
+  },
+
+  "fss_id_026": {
+    "Sankey_spec_filename": "Construction_aggregates_Global_Watari_2016.json",
+    "size_width": 1100,
+    "size_height": 400,
+    "scale": 4E-6,
+    "Jupyter_notebook_origin": "1_F_construction_aggregates_Global_Watari_2016.ipynb",
+    "Jupyter_origin_commit_id": "0e199f9",    
+    "floweaver_repo_URL": "https://github.com/ricklupton/floweaver",
+    "floweaver_commit_id_or_version_tag": "64bd857"
+  },
 
 }

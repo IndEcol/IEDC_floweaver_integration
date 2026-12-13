@@ -121,5 +121,38 @@
     "cement": [
       "fss_id_017"
     ]
-  }
+  },
+
+  "iedc_id_606": {
+    "name": "1_F_Textile_Materials_EU27_2019_2035_Napolano",
+    "Sankey_comment": "This IEDC dataset has one single Sankey config linked to it - this Sankey works for all materials in this dataset.",    
+    "all_materials": [
+      "fss_id_023"
+    ]
+  },
+
+  "iedc_id_608": {
+    "name": "1_F_carbon_flows_Dutch_economy_Petrik_2020",
+    "Sankey_comment": "This IEDC dataset has one single Sankey config linked to it - this Sankey works for all materials in this dataset.",    
+    "all_materials": [
+      "fss_id_024"
+    ]
+  },
+
+  "iedc_id_607": {
+    "name": "1_F_plastic_packaging_flows_Europe_Cimpan_2014",
+    "Sankey_comment": "This IEDC dataset has one single Sankey config linked to it - this Sankey works for all materials in this dataset.",    
+    "all_materials": [
+      "fss_id_025"
+    ]
+  },
+
+  "iedc_id_605": {
+    "name": "1_F_construction_aggregates_Global_Watari_2016",
+    "Sankey_comment": "This IEDC dataset has one single Sankey config linked to it - this Sankey works for all materials in this dataset.",    
+    "all_materials": [
+      "fss_id_026"
+    ]
+  },
+
 }
